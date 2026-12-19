@@ -1,0 +1,49 @@
+# Math Research Index
+
+**Kevin Buehler** · Lean formalizations, computational checks, and math notes
+
+[Zenodo](#zenodo) · [Palomar](#palomar) · [Formal Conjectures](#formal-conjectures) · [Left to Solve](#left-to-solve) · [Askully](#askully)
+
+[Selected Publications](publications.md)
+
+This page lists work already public as of December 19, 2026. A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
+
+## Zenodo
+
+- **Even-cycle-intersecting families of permutations, v9** (Dec 18): [Preprint and files](https://zenodo.org/records/25393292) · [Lean source](https://github.com/kbuehler17/eci-lean/releases/tag/v9). Gives an upper bound of 2^(n−2) for n ≥ 3 not a power of two and brings the number of known exact values to 26 among the first 32.
+  - [v8](https://zenodo.org/records/25330514) (Dec 17) is the preceding version in the same Zenodo record series.
+  - [v7](https://zenodo.org/records/25304727) (Dec 16) is the earlier odd-degree preprint, archived separately on Zenodo.
+- **Factorial separation checked through 10 million, v1.0** (Dec 17): [Software and write-up](https://zenodo.org/records/25309680) · [Code and logs](https://github.com/kbuehler17/factorial-separation-1e7). A finite computational check, not a proof of the conjecture.
+
+## Palomar
+
+These are seven public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
+
+- **Dec 15:** [Erdős 934: h₃(3) = 23](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000001&version=1) · [Lean source](https://github.com/kbuehler17/erdos934-h33-lean)
+- **Dec 8:** [W(3,9) = 77](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000037&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-9-lean)
+- **Dec 6:** [W(3,33) > 1083](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000048&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-33-lean). A lower bound, not an exact value.
+- **Dec 6:** [W(3,6) = 32](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000047&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-6-lean)
+- **Dec 5 (v2):** [Erdős 934: h₃(4) ≥ 71 and the counterexample to the CCJK inequality conjecture](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000042&version=2) · [Lean source](https://github.com/kbuehler17/erdos934-kmp-lean). [v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000042&version=1) was registered Dec 3.
+- **Dec 4:** [W(4,4) = 35](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000076&version=1) · [Lean source](https://github.com/kbuehler17/vdw-4-4-lean)
+- **Dec 3:** [W(3,7) = 46](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000044&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-7-lean)
+
+## Formal Conjectures
+
+Seven merged pull requests link to six of the Palomar records above. These are links to external Lean proofs; the proof bodies are not embedded in Formal Conjectures.
+
+- [Green's problem 14](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/14.lean): W(3,6) = 32 [#8963](https://github.com/google-deepmind/formal-conjectures/pull/8963); W(3,7) = 46 [#9194](https://github.com/google-deepmind/formal-conjectures/pull/9194); W(3,9) = 77 [#9694](https://github.com/google-deepmind/formal-conjectures/pull/9694); W(3,33) > 1083 [#9382](https://github.com/google-deepmind/formal-conjectures/pull/9382).
+- [Erdős problem 934](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/934.lean): h₃(3) = 23 [#10553](https://github.com/google-deepmind/formal-conjectures/pull/10553); h₃(4) ≥ 71 [#9199](https://github.com/google-deepmind/formal-conjectures/pull/9199); counterexample to the CCJK inequality conjecture [#9323](https://github.com/google-deepmind/formal-conjectures/pull/9323).
+- **Issue comment, not a merged proof:** [Factorial separation checked through 10 million](https://github.com/google-deepmind/formal-conjectures/issues/9793#issuecomment-7789974532).
+
+## Left to Solve
+
+- **Merged proof step:** [OEIS A249609, reduction R2.H1](https://github.com/lefttosolve2/open-math-agents/pull/210280). This proves one step of the reduction, not the full conjecture.
+- **Open problem proposal:** [Schur–van der Waerden hybrid numbers SW(t)](https://github.com/lefttosolve2/open-math-agents/pull/275451). The revised proposal asks for values for t ≥ 14 and whether there is a polynomial upper bound. It has not been merged into the problem catalog.
+- **Closed without merging:** [MathOverflow 363120, reduction R1.H1](https://github.com/lefttosolve2/open-math-agents/pull/170615). This submission is not counted as a merged contribution.
+
+## Askully
+
+- **Open, v2** (posted Dec 16; updated Dec 17): [Even-cycle-intersecting families of permutations: an odd-degree bound and exact values](https://askully.org/posts/ASK-2612.00017/). This Askully version follows the Zenodo v8 manuscript.
+- **Open, first version** (Dec 14): [A Lean formalization of h₃(4) ≥ 71 for Erdős Problem 934](https://askully.org/posts/ASK-2612.00008/).
+
+Askully's “Open” label refers to the post's status, not whether the mathematical statement is proved.
