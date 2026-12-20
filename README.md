@@ -10,7 +10,7 @@ This page lists work already public as of December 20, 2026 (UTC). A proof regis
 
 ## Zenodo
 
-- **Even-cycle-intersecting families of permutations, v9** (Dec 18): [Preprint and files](https://zenodo.org/records/25393292) · [Lean source](https://github.com/kbuehler17/eci-lean/releases/tag/v9). Gives an upper bound of 2^(n−2) for n ≥ 3 not a power of two and brings the number of known exact values to 26 among the first 32.
+- **Even-cycle-intersecting families of permutations, v9** (Dec 18): [Preprint and files](https://zenodo.org/records/25393292) · [Lean source](https://github.com/kbuehler17/eci-lean/releases/tag/v9) · [Palomar: Theorem 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000136&version=1). Gives an upper bound of 2^(n−2) for n ≥ 3 not a power of two and brings the number of known exact values to 26 among the first 32.
   - [v8](https://zenodo.org/records/25330514) (Dec 17) is the preceding version in the same Zenodo record series.
   - [v7](https://zenodo.org/records/25304727) (Dec 16) is the earlier odd-degree preprint, archived separately on Zenodo.
 - **Factorial separation checked through 10 million, v1.0** (Dec 17): [Software and write-up](https://zenodo.org/records/25309680) · [Code and logs](https://github.com/kbuehler17/factorial-separation-1e7). A finite computational check, not a proof of the conjecture.
