@@ -44,7 +44,7 @@ Seven merged pull requests link to six of the Palomar records above. These are l
 
 ## Askully
 
-- **Open, v2** (posted Dec 16; updated Dec 17): [Even-cycle-intersecting families of permutations: an odd-degree bound and exact values](https://askully.org/posts/ASK-2612.00017/). This Askully version follows the Zenodo v8 manuscript.
+- **Open, v3** (posted Dec 16; updated Dec 20): [Even-cycle-intersecting families of permutations: the upper bound 2^(n-2) and exact values](https://askully.org/posts/ASK-2612.00017/). This Askully version follows the Zenodo v9 manuscript.
 - **Open, first version** (Dec 14): [A Lean formalization of h₃(4) ≥ 71 for Erdős Problem 934](https://askully.org/posts/ASK-2612.00008/).
 
 Askully's “Open” label refers to the post's status, not whether the mathematical statement is proved.
