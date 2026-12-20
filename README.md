@@ -6,7 +6,7 @@
 
 [Selected Publications](publications.md)
 
-This page lists work already public as of December 19, 2026. A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
+This page lists work already public as of December 20, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
 
 ## Zenodo
 
@@ -17,8 +17,9 @@ This page lists work already public as of December 19, 2026. A proof registratio
 
 ## Palomar
 
-These are seven public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
+These are eight public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
 
+- **Dec 20 (UTC):** [Erdős problem 399: the Erdős–Obláth theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000010&version=1) · [Lean source](https://github.com/kbuehler17/erdos-oblath-lean). An independent formalization of the same statement as Left to Solve #1143.
 - **Dec 15:** [Erdős 934: h₃(3) = 23](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000001&version=1) · [Lean source](https://github.com/kbuehler17/erdos934-h33-lean)
 - **Dec 8:** [W(3,9) = 77](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000037&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-9-lean)
 - **Dec 6:** [W(3,33) > 1083](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000048&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-33-lean). A lower bound, not an exact value.
