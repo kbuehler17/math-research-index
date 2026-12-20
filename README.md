@@ -2,7 +2,7 @@
 
 **Kevin Buehler** · Lean formalizations, computational checks, and math notes
 
-[Zenodo](#zenodo) · [Palomar](#palomar) · [Formal Conjectures](#formal-conjectures) · [Left to Solve](#left-to-solve) · [Askully](#askully)
+[Zenodo](#zenodo) · [Palomar](#palomar) · [Formal Conjectures](#formal-conjectures) · [Left to Solve](#left-to-solve) · [Askully](#askully) · [External coverage](#external-coverage)
 
 [Selected Publications](publications.md)
 
@@ -48,3 +48,10 @@ Seven merged pull requests link to six of the Palomar records above. These are l
 - **Open, first version** (Dec 14): [A Lean formalization of h₃(4) ≥ 71 for Erdős Problem 934](https://askully.org/posts/ASK-2612.00008/).
 
 Askully's “Open” label refers to the post's status, not whether the mathematical statement is proved.
+
+## External coverage
+
+Wolfram MathWorld cites this work in two articles:
+
+- [van der Waerden Number](https://mathworld.wolfram.com/vanderWaerdenNumber.html): five references, covering four Lean formalizations of known exact values and the improved lower bound W(3,33) > 1083.
+- [Line Graph](https://mathworld.wolfram.com/LineGraph.html): two references, covering the Lean formalizations of h3(4) >= 71 and the CCJK inequality refutation, and of h3(3) = 23 for simple graphs.
