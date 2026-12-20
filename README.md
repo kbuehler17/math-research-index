@@ -31,10 +31,11 @@ These are eight public registered Lean records, counting each record once even w
 
 ## Formal Conjectures
 
-Seven merged pull requests link to six of the Palomar records above. These are links to external Lean proofs; the proof bodies are not embedded in Formal Conjectures.
+Eight merged pull requests link to seven of the Palomar records above. These are links to external Lean proofs; the proof bodies are not embedded in Formal Conjectures.
 
 - [Green's problem 14](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/14.lean): W(3,6) = 32 [#8963](https://github.com/google-deepmind/formal-conjectures/pull/8963); W(3,7) = 46 [#9194](https://github.com/google-deepmind/formal-conjectures/pull/9194); W(3,9) = 77 [#9694](https://github.com/google-deepmind/formal-conjectures/pull/9694); W(3,33) > 1083 [#9382](https://github.com/google-deepmind/formal-conjectures/pull/9382).
 - [Erdős problem 934](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/934.lean): h₃(3) = 23 [#10553](https://github.com/google-deepmind/formal-conjectures/pull/10553); h₃(4) ≥ 71 [#9199](https://github.com/google-deepmind/formal-conjectures/pull/9199); counterexample to the CCJK inequality conjecture [#9323](https://github.com/google-deepmind/formal-conjectures/pull/9323).
+- [Erdos problem 399](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/399.lean): Erdos-Oblath theorem [#10969](https://github.com/google-deepmind/formal-conjectures/pull/10969).
 - **Issue comment, not a merged proof:** [Factorial separation checked through 10 million](https://github.com/google-deepmind/formal-conjectures/issues/9793#issuecomment-7789974532).
 
 ## Left to Solve
