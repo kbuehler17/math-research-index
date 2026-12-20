@@ -55,3 +55,9 @@ Wolfram MathWorld cites this work in two articles:
 
 - [van der Waerden Number](https://mathworld.wolfram.com/vanderWaerdenNumber.html): five references, covering four Lean formalizations of known exact values and the improved lower bound W(3,33) > 1083.
 - [Line Graph](https://mathworld.wolfram.com/LineGraph.html): two references, covering the Lean formalizations of h3(4) >= 71 and the CCJK inequality refutation, and of h3(3) = 23 for simple graphs.
+
+### Other references
+
+- [AI Proof Watch](https://aiproofwatch.com/updates/a-coloring-of-1-083-integers-raises-the-lower-bound-for-w-3-33-f7a27ad4): assessment of the 1,083-integer coloring and its Lean certificate for W(3,33) > 1083.
+- [AI and Mathematics Research Watch](https://djalil.chafai.net/aim/archives/20261208T053101Z-70bb5bc8.html) (Dec 8, 2026): Djalil Chafai's digest covers the Formal Conjectures update and the improved W(3,33) lower bound.
+- **Delphi Science:** Palomar listings for [Erdos-Oblath](https://www.delphi.science/r/palomar/PALOMAR-2026-12-20-000010.txt), [h3(3) = 23](https://www.delphi.science/r/palomar/PALOMAR-2026-12-15-000001.txt), [h3(4) >= 71](https://www.delphi.science/r/palomar/PALOMAR-2026-12-03-000042.txt), [W(4,4) = 35](https://www.delphi.science/r/palomar/PALOMAR-2026-12-04-000076.txt), and [W(3,7) = 46](https://www.delphi.science/r/palomar/PALOMAR-2026-12-03-000044.txt). These listings index Palomar records; they are not independent verification.
