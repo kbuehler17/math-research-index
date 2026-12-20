@@ -4,6 +4,11 @@
 
 This bibliography follows the order and dates of the Publications section on my [LinkedIn profile](https://www.linkedin.com/in/kevinbuehler). Publisher pages may give different dates. Entries where I was quoted, conducted an interview, or contributed to an anthology are labeled.
 
+## 2026
+
+- [Even-cycle-intersecting families of permutations: the upper bound 2^(n-2) and exact values](https://doi.org/10.5281/zenodo.25393292)  
+  Zenodo · Dec 18, 2026
+
 ## 2025–2023
 
 - [Banking on gen AI in the credit business: The route to value creation](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/banking-on-gen-ai-in-the-credit-business-the-route-to-value-creation)  
