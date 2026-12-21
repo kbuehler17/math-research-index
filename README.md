@@ -8,6 +8,22 @@
 
 This page lists work already public as of December 20, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
 
+<a name="external-coverage"></a>
+
+## Independent references and coverage
+
+Wolfram MathWorld cites this work in two articles:
+
+- [van der Waerden Number](https://mathworld.wolfram.com/vanderWaerdenNumber.html): five references, covering four Lean formalizations of known exact values and the improved lower bound W(3,33) > 1083.
+- [Line Graph](https://mathworld.wolfram.com/LineGraph.html): two references, covering the Lean formalizations of h3(4) >= 71 and the CCJK inequality refutation, and of h3(3) = 23 for simple graphs.
+
+### Other references
+
+- [AI Proof Watch · Mixed van der Waerden numbers](https://aiproofwatch.com/problems/mixed-van-der-waerden-three): historical context for W(3,33).
+- [AI Proof Watch](https://aiproofwatch.com/updates/a-coloring-of-1-083-integers-raises-the-lower-bound-for-w-3-33-f7a27ad4): assessment of the 1,083-integer coloring and its Lean certificate for W(3,33) > 1083.
+- [AI and Mathematics Research Watch](https://djalil.chafai.net/aim/archives/20261208T053101Z-70bb5bc8.html) (Dec 8, 2026): Djalil Chafai's digest covers the Formal Conjectures update and the improved W(3,33) lower bound.
+- **Delphi Science:** Palomar listings for [Erdos-Oblath](https://www.delphi.science/r/palomar/PALOMAR-2026-12-20-000010.txt), [h3(3) = 23](https://www.delphi.science/r/palomar/PALOMAR-2026-12-15-000001.txt), [h3(4) >= 71](https://www.delphi.science/r/palomar/PALOMAR-2026-12-03-000042.txt), [W(4,4) = 35](https://www.delphi.science/r/palomar/PALOMAR-2026-12-04-000076.txt), and [W(3,7) = 46](https://www.delphi.science/r/palomar/PALOMAR-2026-12-03-000044.txt). These listings index Palomar records; they are not independent verification.
+
 ## Zenodo
 
 - **Even-cycle-intersecting families of permutations, v9** (Dec 18): [Preprint and files](https://zenodo.org/records/25393292) · [Lean source](https://github.com/kbuehler17/eci-lean/releases/tag/v9) · [Palomar: Theorem 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000136&version=1). Gives an upper bound of 2^(n−2) for n ≥ 3 not a power of two and brings the number of known exact values to 26 among the first 32.
@@ -51,16 +67,3 @@ Eight merged pull requests link to seven of the Palomar records above. These are
 - **Open, first version** (Dec 14): [A Lean formalization of h₃(4) ≥ 71 for Erdős Problem 934](https://askully.org/posts/ASK-2612.00008/).
 
 Askully's “Open” label refers to the post's status, not whether the mathematical statement is proved.
-
-## External coverage
-
-Wolfram MathWorld cites this work in two articles:
-
-- [van der Waerden Number](https://mathworld.wolfram.com/vanderWaerdenNumber.html): five references, covering four Lean formalizations of known exact values and the improved lower bound W(3,33) > 1083.
-- [Line Graph](https://mathworld.wolfram.com/LineGraph.html): two references, covering the Lean formalizations of h3(4) >= 71 and the CCJK inequality refutation, and of h3(3) = 23 for simple graphs.
-
-### Other references
-
-- [AI Proof Watch](https://aiproofwatch.com/updates/a-coloring-of-1-083-integers-raises-the-lower-bound-for-w-3-33-f7a27ad4): assessment of the 1,083-integer coloring and its Lean certificate for W(3,33) > 1083.
-- [AI and Mathematics Research Watch](https://djalil.chafai.net/aim/archives/20261208T053101Z-70bb5bc8.html) (Dec 8, 2026): Djalil Chafai's digest covers the Formal Conjectures update and the improved W(3,33) lower bound.
-- **Delphi Science:** Palomar listings for [Erdos-Oblath](https://www.delphi.science/r/palomar/PALOMAR-2026-12-20-000010.txt), [h3(3) = 23](https://www.delphi.science/r/palomar/PALOMAR-2026-12-15-000001.txt), [h3(4) >= 71](https://www.delphi.science/r/palomar/PALOMAR-2026-12-03-000042.txt), [W(4,4) = 35](https://www.delphi.science/r/palomar/PALOMAR-2026-12-04-000076.txt), and [W(3,7) = 46](https://www.delphi.science/r/palomar/PALOMAR-2026-12-03-000044.txt). These listings index Palomar records; they are not independent verification.
