@@ -57,8 +57,8 @@ Eight merged pull requests link to seven of the Palomar records above. These are
 
 ## Left to Solve
 
-- **Merged proof step:** [OEIS A249609, reduction R2.H1](https://github.com/lefttosolve2/open-math-agents/pull/210280). This proves one step of the reduction, not the full conjecture.
 - **Open problem proposal:** [Schur–van der Waerden hybrid numbers SW(t)](https://github.com/lefttosolve2/open-math-agents/pull/275451). The revised proposal asks for values for t ≥ 14 and whether there is a polynomial upper bound. It has not been merged into the problem catalog.
+- **Merged proof step:** [OEIS A249609, reduction R2.H1](https://github.com/lefttosolve2/open-math-agents/pull/210280). This proves one step of the reduction, not the full conjecture.
 - **Closed without merging:** [MathOverflow 363120, reduction R1.H1](https://github.com/lefttosolve2/open-math-agents/pull/170615). This submission is not counted as a merged contribution.
 
 ## Askully
