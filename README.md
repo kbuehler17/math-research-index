@@ -10,15 +10,15 @@ This page lists work already public as of December 21, 2026 (UTC). A proof regis
 
 <a name="external-coverage"></a>
 
-## Independent references and coverage
+<a name="independent-references-and-coverage"></a>
 
-Wolfram MathWorld cites this work in two articles:
+## External references and coverage
 
-- [van der Waerden Number](https://mathworld.wolfram.com/vanderWaerdenNumber.html): five references, covering four Lean formalizations of known exact values and the improved lower bound W(3,33) > 1083.
-- [Line Graph](https://mathworld.wolfram.com/LineGraph.html): two references, covering the Lean formalizations of h3(4) >= 71 and the CCJK inequality refutation, and of h3(3) = 23 for simple graphs.
+- Wolfram MathWorld cites this work in two articles:
+  - [van der Waerden Number](https://mathworld.wolfram.com/vanderWaerdenNumber.html): five references, covering four Lean formalizations of known exact values and the improved lower bound W(3,33) > 1083.
+  - [Line Graph](https://mathworld.wolfram.com/LineGraph.html): two references, covering the Lean formalizations of h3(4) >= 71 and the CCJK inequality refutation, and of h3(3) = 23 for simple graphs.
 
-### Other references
-
+  <a name="other-references"></a>
 - [AI Proof Watch · Mixed van der Waerden numbers](https://aiproofwatch.com/problems/mixed-van-der-waerden-three): historical context for W(3,33).
 - [AI Proof Watch](https://aiproofwatch.com/updates/a-coloring-of-1-083-integers-raises-the-lower-bound-for-w-3-33-f7a27ad4): assessment of the 1,083-integer coloring and its Lean certificate for W(3,33) > 1083.
 - [AI and Mathematics Research Watch](https://djalil.chafai.net/aim/archives/20261208T053101Z-70bb5bc8.html) (Dec 8, 2026): Djalil Chafai's digest covers the Formal Conjectures update and the improved W(3,33) lower bound.
