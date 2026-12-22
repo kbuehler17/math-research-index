@@ -6,7 +6,7 @@
 
 [Selected Publications](publications.md)
 
-This page lists work already public as of December 20, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
+This page lists work already public as of December 21, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
 
 <a name="external-coverage"></a>
 
@@ -34,8 +34,9 @@ Wolfram MathWorld cites this work in two articles:
 
 ## Palomar
 
-These are eight public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
+This section lists nine public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
 
+- **Dec 21 (UTC):** [Four-colour Sands–Sauer–Woodrow counterexample](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000079&version=1) · [Lean source](https://github.com/kbuehler17/ssw-four-colours-lean). Lean formalization of the six-vertex example by Galeana-Sánchez and Rojas-Monroy (2004), using the diagram in Naydel Sánchez Castro's thesis. The original three-colour question remains open.
 - **Dec 20 (UTC):** [Erdős problem 399: the Erdős–Obláth theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000010&version=1) · [Lean source](https://github.com/kbuehler17/erdos-oblath-lean). An independent formalization of the same statement as Left to Solve #1143.
 - **Dec 15:** [Erdős 934: h₃(3) = 23](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000001&version=1) · [Lean source](https://github.com/kbuehler17/erdos934-h33-lean)
 - **Dec 8:** [W(3,9) = 77](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000037&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-9-lean)
