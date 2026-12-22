@@ -36,15 +36,15 @@ Wolfram MathWorld cites this work in two articles:
 
 This section lists nine public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
 
-- **Dec 21 (UTC):** [Four-colour Sands–Sauer–Woodrow counterexample](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000079&version=1) · [Lean source](https://github.com/kbuehler17/ssw-four-colours-lean). Lean formalization of the six-vertex example by Galeana-Sánchez and Rojas-Monroy (2004), using the diagram in Naydel Sánchez Castro's thesis. The original three-colour question remains open.
-- **Dec 20 (UTC):** [Erdős problem 399: the Erdős–Obláth theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000010&version=1) · [Lean source](https://github.com/kbuehler17/erdos-oblath-lean). An independent formalization of the same statement as Left to Solve #1143.
-- **Dec 15:** [Erdős 934: h₃(3) = 23](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000001&version=1) · [Lean source](https://github.com/kbuehler17/erdos934-h33-lean)
-- **Dec 8:** [W(3,9) = 77](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000037&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-9-lean)
-- **Dec 6:** [W(3,33) > 1083](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000048&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-33-lean). A lower bound, not an exact value.
-- **Dec 6:** [W(3,6) = 32](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000047&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-6-lean)
-- **Dec 5 (v2):** [Erdős 934: h₃(4) ≥ 71 and the counterexample to the CCJK inequality conjecture](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000042&version=2) · [Lean source](https://github.com/kbuehler17/erdos934-kmp-lean). [v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000042&version=1) was registered Dec 3.
-- **Dec 4:** [W(4,4) = 35](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000076&version=1) · [Lean source](https://github.com/kbuehler17/vdw-4-4-lean)
-- **Dec 3:** [W(3,7) = 46](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000044&version=1) · [Lean source](https://github.com/kbuehler17/vdw-3-7-lean)
+- [Four-colour Sands–Sauer–Woodrow counterexample](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000079&version=1) (Dec 21): [Lean source](https://github.com/kbuehler17/ssw-four-colours-lean). Lean formalization of the six-vertex example by Galeana-Sánchez and Rojas-Monroy (2004), using the diagram in Naydel Sánchez Castro's thesis. The original three-colour question remains open.
+- [Erdős problem 399: the Erdős–Obláth theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000010&version=1) (Dec 20): [Lean source](https://github.com/kbuehler17/erdos-oblath-lean). An independent formalization of the same statement as Left to Solve #1143.
+- [Erdős 934: h₃(3) = 23](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000001&version=1) (Dec 15): [Lean source](https://github.com/kbuehler17/erdos934-h33-lean)
+- [W(3,9) = 77](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000037&version=1) (Dec 8): [Lean source](https://github.com/kbuehler17/vdw-3-9-lean)
+- [W(3,33) > 1083](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000048&version=1) (Dec 6): [Lean source](https://github.com/kbuehler17/vdw-3-33-lean). A lower bound, not an exact value.
+- [W(3,6) = 32](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000047&version=1) (Dec 6): [Lean source](https://github.com/kbuehler17/vdw-3-6-lean)
+- [Erdős 934: h₃(4) ≥ 71 and the counterexample to the CCJK inequality conjecture](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000042&version=2) (Dec 5, v2): [Lean source](https://github.com/kbuehler17/erdos934-kmp-lean). [v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000042&version=1) was registered Dec 3.
+- [W(4,4) = 35](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000076&version=1) (Dec 4): [Lean source](https://github.com/kbuehler17/vdw-4-4-lean)
+- [W(3,7) = 46](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000044&version=1) (Dec 3): [Lean source](https://github.com/kbuehler17/vdw-3-7-lean)
 
 ## Formal Conjectures
 
