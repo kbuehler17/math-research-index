@@ -18,7 +18,7 @@ My current principal research interest is even-cycle-intersecting families of pe
 
 [Selected Publications](publications.md)
 
-This page lists work already public as of December 22, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
+This page lists work already public as of December 23, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
 
 <a name="external-coverage"></a>
 
@@ -78,7 +78,7 @@ Eight merged pull requests link to seven of the Palomar records above. These are
 
 ## Askully
 
-- **Open, v3** (posted Dec 16; updated Dec 20): [Even-cycle-intersecting families of permutations: the upper bound 2^(n-2) and exact values](https://askully.org/posts/ASK-2612.00017/). This Askully version follows the Zenodo v9 manuscript.
+- **Open, v4** (posted Dec 16; updated Dec 23): [Halving the Eventown Bound: Even-cycle-intersecting families of permutations and exact values](https://askully.org/posts/ASK-2612.00017/). This Askully version follows the Zenodo v10 manuscript.
 - **Open, first version** (Dec 14): [A Lean formalization of h₃(4) ≥ 71 for Erdős Problem 934](https://askully.org/posts/ASK-2612.00008/).
 
 Askully's “Open” label refers to the post's status, not whether the mathematical statement is proved.
