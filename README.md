@@ -6,7 +6,7 @@
 
 [Selected Publications](publications.md)
 
-This page lists work already public as of December 21, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
+This page lists work already public as of December 22, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
 
 <a name="external-coverage"></a>
 
@@ -26,8 +26,9 @@ This page lists work already public as of December 21, 2026 (UTC). A proof regis
 
 ## Zenodo
 
-- **Even-cycle-intersecting families of permutations, v9** (Dec 18): [Preprint and files](https://zenodo.org/records/25393292) · [Lean source](https://github.com/kbuehler17/eci-lean/releases/tag/v9) · [Palomar: Theorem 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000136&version=1). Gives an upper bound of 2^(n−2) for n ≥ 3 not a power of two and brings the number of known exact values to 26 among the first 32.
-  - [v8](https://zenodo.org/records/25330514) (Dec 17) is the preceding version in the same Zenodo record series.
+- **Halving the Eventown Bound: Even-cycle-intersecting families of permutations and exact values, v10** (Dec 22): [Preprint](https://doi.org/10.5281/zenodo.25544673) · [Lean source and checks](https://github.com/kbuehler17/halving-the-eventown-bound/releases/tag/v10). This work proves the halved upper bound in degrees that are not powers of two and a doubling bound, establishes 17 additional exact values of M(n) (26 of the first 32 are now known), and proves that Sylow 2-subgroups are inclusion-maximal even-cycle-intersecting families.
+  - **Even-cycle-intersecting families of permutations, v9** (Dec 18): [Preprint and files](https://zenodo.org/records/25393292) · [Lean source](https://github.com/kbuehler17/eci-lean/releases/tag/v9) · [Palomar: Theorem 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000136&version=1). Gives an upper bound of 2^(n−2) for n ≥ 3 not a power of two and brings the number of known exact values to 26 among the first 32.
+  - [v8](https://zenodo.org/records/25330514) (Dec 17) is an earlier version in the same Zenodo record series.
   - [v7](https://zenodo.org/records/25304727) (Dec 16) is the earlier odd-degree preprint, archived separately on Zenodo.
 - **Schur-van der Waerden numbers: certified values through length 12, v11** (Dec 20): [Preprint](https://doi.org/10.5281/zenodo.25464329) · [Source and supporting files](https://github.com/kbuehler17/schur-van-der-waerden-lean) · [Proof files](https://github.com/kbuehler17/schur-van-der-waerden-lean/releases/tag/t12-proofs).
 - **Factorial separation checked through 10 million, v1.0** (Dec 17): [Software and write-up](https://zenodo.org/records/25309680) · [Code and logs](https://github.com/kbuehler17/factorial-separation-1e7). A finite computational check, not a proof of the conjecture.
