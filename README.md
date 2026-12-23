@@ -10,7 +10,7 @@ My research explores how human-supervised and human-directed teams of frontier A
 
 My current principal research interest is even-cycle-intersecting families of permutations, where I am building on the work of Professor Nathan Lindzey described in ["An Eventown Result for Permutations"](https://arxiv.org/abs/2601.12613).
 
-[Research index](https://github.com/kbuehler17/math-research-index) · [Selected Publications](https://github.com/kbuehler17/selected-publications) · [Principal preprint](https://doi.org/10.5281/zenodo.25544673) · [Formal proofs](https://github.com/kbuehler17/halving-the-eventown-bound)
+[GitHub profile](https://github.com/kbuehler17) · [Research index](https://github.com/kbuehler17/math-research-index) · [Selected Publications](https://github.com/kbuehler17/selected-publications) · [Principal preprint](https://doi.org/10.5281/zenodo.25544673) · [Formal proofs](https://github.com/kbuehler17/halving-the-eventown-bound)
 
 **Kevin Buehler** · Lean formalizations, computational checks, and math notes
 
