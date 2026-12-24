@@ -10,7 +10,7 @@ My research explores how human-supervised and human-directed teams of frontier A
 
 My current principal research interest is even-cycle-intersecting families of permutations, where I am building on the work of Professor Nathan Lindzey described in ["An Eventown Result for Permutations"](https://arxiv.org/abs/2601.12613).
 
-[GitHub profile](https://github.com/kbuehler17) · [Research index](https://github.com/kbuehler17/math-research-index) · [Selected Publications](https://github.com/kbuehler17/selected-publications) · [Principal preprint](https://doi.org/10.5281/zenodo.25544673) · [Formal proofs](https://github.com/kbuehler17/halving-the-eventown-bound)
+[GitHub profile](https://github.com/kbuehler17) · [Math research index](https://github.com/kbuehler17/math-research-index) · [Selected publications](https://github.com/kbuehler17/selected-publications) · [Principal preprint](https://doi.org/10.5281/zenodo.25544673) · [Formal proofs](https://github.com/kbuehler17/halving-the-eventown-bound)
 
 **Kevin Buehler** · Lean formalizations, computational checks, and math notes
 
@@ -49,7 +49,7 @@ This page lists work already public as of December 23, 2026 (UTC). A proof regis
 
 This section lists eleven public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
 
-- [Halving the Eventown Bound (Theorem 1)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000136&version=1) (Dec 20): [Lean source](https://github.com/kbuehler17/eci-theorem1-palomar). Lean proofs of the bound 2^(n−2) for n ≥ 3 not a power of two and the separate bounds of 2^(n−3) for the even and odd parts.
+- [Halving the Eventown Bound (Theorem 1)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000136&version=1) (Dec 20): [Lean source](https://github.com/kbuehler17/eci-theorem1-palomar). Lean proofs of the upper bound 2^(n−2) for n ≥ 3 not a power of two, half of the upper bound put forth by Lindzey of 2^(n-1), and the separate upper bounds of 2^(n−3) for the even and odd parts.
 - [Doubling Up in Eventown (Theorem 2)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000126&version=1) (Dec 22): [Lean source](https://github.com/kbuehler17/a-lean-proof-of-theorem-2-for-even-cycle-intersecting-families-of-permutations/commit/0f15f26a98a041a9104ebd653f03caec60a353c1). Lean proofs of one-step and iterated doubling, and of how a sharp bound at the odd part extends to the original degree.
 - [Four-colour Sands–Sauer–Woodrow counterexample](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000079&version=1) (Dec 21): [Lean source](https://github.com/kbuehler17/ssw-four-colours-lean). Lean formalization of the six-vertex example by Galeana-Sánchez and Rojas-Monroy (2004), using the diagram in Naydel Sánchez Castro's thesis. The original three-colour question remains open.
 - [Erdős problem 399: the Erdős–Obláth theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000010&version=1) (Dec 20): [Lean source](https://github.com/kbuehler17/erdos-oblath-lean). An independent formalization of the same statement as Left to Solve #1143.
