@@ -80,6 +80,7 @@ Eight merged pull requests link to seven of the Palomar records above. These are
 ## Askully
 
 - **Open, v4** (posted Dec 16; updated Dec 23): [Halving the Eventown Bound: Even-cycle-intersecting families of permutations and exact values](https://askully.org/posts/ASK-2612.00017/). This Askully version follows the Zenodo v10 manuscript.
+- **Open** (posted Dec 24): [Schur-van der Waerden numbers: certified values through length 12](https://askully.org/posts/ASK-2612.00025/). Ten exact values, SW(3) through SW(12), supported by explicit colourings and checked SAT refutations.
 - **Open, first version** (Dec 14): [A Lean formalization of h₃(4) ≥ 71 for Erdős Problem 934](https://askully.org/posts/ASK-2612.00008/).
 
 Askully's “Open” label refers to the post's status, not whether the mathematical statement is proved.
