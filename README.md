@@ -47,8 +47,9 @@ This page lists work already public as of December 23, 2026 (UTC). A proof regis
 
 ## Palomar
 
-This section lists ten public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
+This section lists eleven public registered Lean records, counting each record once even when it has more than one version. Registration does not mean human peer review.
 
+- [Halving the Eventown Bound (Theorem 1)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000136&version=1) (Dec 20): [Lean source](https://github.com/kbuehler17/eci-theorem1-palomar). Lean proofs of the bound 2^(n−2) for n ≥ 3 not a power of two and the separate bounds of 2^(n−3) for the even and odd parts.
 - [Doubling Up in Eventown (Theorem 2)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000126&version=1) (Dec 22): [Lean source](https://github.com/kbuehler17/a-lean-proof-of-theorem-2-for-even-cycle-intersecting-families-of-permutations/commit/0f15f26a98a041a9104ebd653f03caec60a353c1). Lean proofs of one-step and iterated doubling, and of how a sharp bound at the odd part extends to the original degree.
 - [Four-colour Sands–Sauer–Woodrow counterexample](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000079&version=1) (Dec 21): [Lean source](https://github.com/kbuehler17/ssw-four-colours-lean). Lean formalization of the six-vertex example by Galeana-Sánchez and Rojas-Monroy (2004), using the diagram in Naydel Sánchez Castro's thesis. The original three-colour question remains open.
 - [Erdős problem 399: the Erdős–Obláth theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000010&version=1) (Dec 20): [Lean source](https://github.com/kbuehler17/erdos-oblath-lean). An independent formalization of the same statement as Left to Solve #1143.
