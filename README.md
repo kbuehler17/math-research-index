@@ -14,11 +14,11 @@ My current principal research interest is even-cycle-intersecting families of pe
 
 **Kevin Buehler** · Lean formalizations, computational checks, and math notes
 
-[Zenodo](#zenodo) · [Palomar](#palomar) · [Formal Conjectures](#formal-conjectures) · [Left to Solve](#left-to-solve) · [Askully](#askully) · [External coverage](#external-coverage)
+[Zenodo](#zenodo) · [Hexagon](#hexagon) · [Palomar](#palomar) · [Formal Conjectures](#formal-conjectures) · [Left to Solve](#left-to-solve) · [Askully](#askully) · [External coverage](#external-coverage)
 
 [Selected Publications](publications.md)
 
-This page lists work already public as of December 25, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
+This page lists work already public as of December 26, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
 
 <a name="external-coverage"></a>
 
@@ -46,6 +46,14 @@ This page lists work already public as of December 25, 2026 (UTC). A proof regis
 - **Schur-van der Waerden numbers: certified values through length 12, v11** (Dec 20): [Preprint](https://doi.org/10.5281/zenodo.25464329) · [Source and supporting files](https://github.com/kbuehler17/schur-van-der-waerden-lean) · [Proof files](https://github.com/kbuehler17/schur-van-der-waerden-lean/releases/tag/t12-proofs).
 - **Factorial separation checked through 10 million, v1.0** (Dec 17): [Software and write-up](https://zenodo.org/records/25309680) · [Code and logs](https://github.com/kbuehler17/factorial-separation-1e7). A finite computational check, not a proof of the conjecture.
 - **Lean formalizations of the van der Waerden numbers W(3,6) through W(3,9), v2** (Dec 25): [Preprint](https://doi.org/10.5281/zenodo.25629311) · Lean source: [W(3,6)](https://github.com/kbuehler17/vdw-3-6-lean), [W(3,7)](https://github.com/kbuehler17/vdw-3-7-lean), [W(3,8)](https://github.com/kbuehler17/vdw-3-8-lean), [W(3,9)](https://github.com/kbuehler17/vdw-3-9-lean). A note on the Lean proofs of four known values (32, 46, 58, 77), each with an explicit colouring for the lower bound and a verified exhaustive search for the upper bound.
+
+## Hexagon
+
+Preprints on Hexagon. Posting there is not peer review.
+
+- **[Halving the Eventown Bound: Even-cycle-intersecting families of permutations and exact values](https://hexagonmath.org/2612.08599)** (Dec 26). [Nathan Lindzey](https://arxiv.org/abs/2601.12613) proved that M(n), the size of the largest even-cycle-intersecting family of permutations of n points, is at most 2^(n−1). This work halves that bound to 2^(n−2) for every n ≥ 3 that is not a power of two. It also proves a doubling bound, establishes 17 additional exact values of M(n) (26 of the first 32 are now known), and proves that Sylow 2-subgroups are inclusion-maximal even-cycle-intersecting families.
+- **[Schur-van der Waerden numbers: certified values through length 12](https://hexagonmath.org/2612.08628)** (Dec 26). Ten exact values, SW(3) through SW(12), supported by explicit colourings and checked SAT refutations.
+- **[The factorial separation conjecture holds for 8 ≤ n ≤ 10^7](https://hexagonmath.org/2612.08637)** (Dec 26). A finite computational check of Valmir Krasniqi's conjecture that |n! − m^k| > n, not a proof of the full conjecture. Full proofs have since been announced by others, and the paper cites them.
 
 ## Palomar
 
