@@ -8,7 +8,8 @@ citation: true
 
 Even-cycle-intersecting families of permutations and exact values
 
-**Kevin Buehler, supported by AI** · Preprint, 25 December 2026
+**Kevin Buehler, supported by AI** · Preprint, 25 December 2026<br>
+DOI: [10.5281/zenodo.25642687](https://doi.org/10.5281/zenodo.25642687)
 
 [Paper](https://doi.org/10.5281/zenodo.25642687) · [Lean 4 source](https://github.com/kbuehler17/halving-the-eventown-bound-v11/tree/v11) · [Visual explainer (PDF download)](https://github.com/kbuehler17/halving-the-eventown-bound-v11/raw/main/Halving-the-Eventown-Bound-Explainer.pdf)
 
