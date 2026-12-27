@@ -18,7 +18,7 @@ My current principal research interest is even-cycle-intersecting families of pe
 
 [Selected Publications](publications.md)
 
-This page lists work already public as of December 26, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
+This page lists work already public as of December 27, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
 
 <a name="external-coverage"></a>
 
@@ -53,6 +53,7 @@ This page lists work already public as of December 26, 2026 (UTC). A proof regis
 Preprints on Hexagon. Posting there is not peer review.
 
 - **[Halving the Eventown Bound: Even-cycle-intersecting families of permutations and exact values](https://hexagonmath.org/2612.08599)** (Dec 26). [Nathan Lindzey](https://arxiv.org/abs/2601.12613) proved that M(n), the size of the largest even-cycle-intersecting family of permutations of n points, is at most 2^(n−1). This work halves that bound to 2^(n−2) for every n ≥ 3 that is not a power of two. It also proves a doubling bound, establishes 17 additional exact values of M(n) (26 of the first 32 are now known), and proves that Sylow 2-subgroups are inclusion-maximal even-cycle-intersecting families.
+- **[Shuffling into Oddtown: Prime-singular families of permutations and cosets of Sylow subgroups](https://hexagonmath.org/2612.09310)** (Dec 27). Taking up odd primes, where [Nathan Lindzey](https://arxiv.org/abs/2601.12613) noted the right bound is unclear, this work shows that for every odd prime p, Sylow p-subgroups fail to be inclusion-maximal p-singular families in infinitely many degrees, in contrast to p = 2. Exhaustive computer search finds the first such degree for p = 3, 5, 7 and 11 (8, 18, 16 and 24). A rank argument bounds every p-singular family in S<sub>n</sub> by C(2n−2, n−1).
 - **[Schur-van der Waerden numbers: certified values through length 12](https://hexagonmath.org/2612.08628)** (Dec 26). Ten exact values, SW(3) through SW(12), supported by explicit colourings and checked SAT refutations.
 - **[The factorial separation conjecture holds for 8 ≤ n ≤ 10^7](https://hexagonmath.org/2612.08637)** (Dec 26). A finite computational check of Valmir Krasniqi's conjecture that \|n! − m^k\| > n, not a proof of the full conjecture. Full proofs have since been announced by others, and the paper cites them.
 
