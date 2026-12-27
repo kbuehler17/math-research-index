@@ -1,6 +1,6 @@
 <!-- Setup Google Analytics -->
 {% include head-custom-google-analytics.html %}
-{% if page.citation %}
+{% if page.citation == true %}
 <meta name="citation_title" content="Halving the Eventown Bound: Even-cycle-intersecting families of permutations and exact values" />
 <meta name="citation_author" content="Buehler, Kevin" />
 <meta name="citation_publication_date" content="2026/12/25" />
@@ -8,5 +8,14 @@
 <meta name="citation_pdf_url" content="https://kbuehler17.github.io/math-research-index/Halving-the-Eventown-Bound.pdf" />
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Halving the Eventown Bound: Even-cycle-intersecting families of permutations and exact values","author":{"@type":"Person","name":"Kevin Buehler"},"datePublished":"2026-12-25","identifier":"https://doi.org/10.5281/zenodo.25642687","sameAs":"https://doi.org/10.5281/zenodo.25642687","url":"https://kbuehler17.github.io/math-research-index/Halving-the-Eventown-Bound.html"}
+</script>
+{% endif %}
+{% if page.citation == "oddtown" %}
+<meta name="citation_title" content="Shuffling into Oddtown: Prime-singular families of permutations and cosets of Sylow subgroups" />
+<meta name="citation_author" content="Buehler, Kevin" />
+<meta name="citation_publication_date" content="2026/12/26" />
+<meta name="citation_doi" content="10.5281/zenodo.25673251" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Shuffling into Oddtown: Prime-singular families of permutations and cosets of Sylow subgroups","author":{"@type":"Person","name":"Kevin Buehler"},"datePublished":"2026-12-26","identifier":"https://doi.org/10.5281/zenodo.25673251","sameAs":"https://doi.org/10.5281/zenodo.25673251","url":"https://kbuehler17.github.io/math-research-index/Shuffling-into-Oddtown.html"}
 </script>
 {% endif %}
