@@ -11,7 +11,7 @@ Prime-singular families of permutations and cosets of Sylow subgroups
 **Kevin Buehler, supported by AI** · Preprint, 26 December 2026<br>
 DOI: [10.5281/zenodo.25673251](https://doi.org/10.5281/zenodo.25673251)
 
-[Paper](https://doi.org/10.5281/zenodo.25673251) · [Paper source and computation package](https://github.com/kbuehler17/shuffling-into-oddtown)
+[Paper](https://doi.org/10.5281/zenodo.25673251) · [Paper source and computation package](https://github.com/kbuehler17/shuffling-into-oddtown) · [Visual explainer (PDF download)](https://github.com/kbuehler17/shuffling-into-oddtown/raw/main/Shuffling-into-Oddtown-Explainer.pdf)
 
 ## Abstract
 
