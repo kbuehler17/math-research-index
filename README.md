@@ -18,7 +18,7 @@ My current principal research interest is even-cycle-intersecting families of pe
 
 [Selected Publications](publications.md)
 
-This page lists work already public as of December 27, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
+This page lists work already public as of December 28, 2026 (UTC). A proof registration, a merged proof link, a finite computation, and a problem proposal are different kinds of contributions. I label them separately. The linked records give the mathematical sources, contributor credit, and AI disclosures.
 
 <a name="external-coverage"></a>
 
@@ -47,6 +47,7 @@ This page lists work already public as of December 27, 2026 (UTC). A proof regis
 - **Schur-van der Waerden numbers: certified values through length 12, v11** (Dec 20): [Preprint](https://doi.org/10.5281/zenodo.25464329) · [Source and supporting files](https://github.com/kbuehler17/schur-van-der-waerden-lean) · [Proof files](https://github.com/kbuehler17/schur-van-der-waerden-lean/releases/tag/t12-proofs).
 - **Factorial separation checked through 10 million, v1.0** (Dec 17): [Software and write-up](https://zenodo.org/records/25309680) · [Code and logs](https://github.com/kbuehler17/factorial-separation-1e7). A finite computational check, not a proof of the conjecture.
 - **Lean formalizations of the van der Waerden numbers W(3,6) through W(3,9), v2** (Dec 25): [Preprint](https://doi.org/10.5281/zenodo.25629311) · Lean source: [W(3,6)](https://github.com/kbuehler17/vdw-3-6-lean), [W(3,7)](https://github.com/kbuehler17/vdw-3-7-lean), [W(3,8)](https://github.com/kbuehler17/vdw-3-8-lean), [W(3,9)](https://github.com/kbuehler17/vdw-3-9-lean). A note on the Lean proofs of four known values (32, 46, 58, 77), each with an explicit colouring for the lower bound and a verified exhaustive search for the upper bound.
+- **[Van der Waerden Leapfrog](Van-der-Waerden-Leapfrog.md): Seventeen New Lower Bounds for w(2; 3, k), k = 68, 77 and 86 ≤ k ≤ 100** (Dec 28): [Preprint](https://doi.org/10.5281/zenodo.25707584) · [Paper, colorings and Lean proofs](https://github.com/kbuehler17/van-der-waerden-leapfrog). Raises the best known lower bounds for seventeen values of k, by 18 to 326.
 
 ## Hexagon
 
