@@ -26,8 +26,9 @@ This page lists work already public as of December 29, 2026. A proof registratio
 
 ## External references and coverage
 
-- Wolfram MathWorld cites this work in two articles:
-  - [van der Waerden Number](https://mathworld.wolfram.com/vanderWaerdenNumber.html): five references, covering four Lean formalizations of known exact values and the improved lower bound W(3,33) > 1083.
+- Wolfram MathWorld cites this work in three articles:
+  - [van der Waerden Number](https://mathworld.wolfram.com/vanderWaerdenNumber.html): seven references, covering five Lean formalizations of known exact values (W(3,6), W(3,7), W(3,8), W(3,9) and W(4,4)), the lower bound W(3,33) > 1083, and a table of seventeen lower bounds from Van der Waerden Leapfrog.
+  - [Eventown Theorem](https://mathworld.wolfram.com/EventownTheorem.html): one reference, for improving Lindzey's upper bound of 2^(n−1) for even-cycle-intersecting families of permutations to 2^(n−2) for n ≥ 3 not a power of two.
   - [Line Graph](https://mathworld.wolfram.com/LineGraph.html): two references, covering the Lean formalizations of h3(4) >= 71 and the CCJK inequality refutation, and of h3(3) = 23 for simple graphs.
 
   <a name="other-references"></a>
