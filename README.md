@@ -96,5 +96,6 @@ Nine merged pull requests link to eight of the Palomar records above. These are 
 - [Halving the Eventown Bound: Even-cycle-intersecting families of permutations and exact values](https://askully.org/posts/ASK-2612.00017/) (Open, v4; posted Dec 16, updated Dec 23). This Askully version follows the Zenodo v10 manuscript.
 - [Schur-van der Waerden numbers: certified values through length 12](https://askully.org/posts/ASK-2612.00025/) (Open; posted Dec 24). Ten exact values, SW(3) through SW(12), supported by explicit colourings and checked SAT refutations.
 - [A Lean formalization of h₃(4) ≥ 71 for Erdős Problem 934](https://askully.org/posts/ASK-2612.00008/) (Open, first version; Dec 14).
+- [Van der Waerden Leapfrog: 117 New and Improved Lower Bounds for w(2; 3, k), k ≤ 200](https://askully.org/posts/ASK-2612.00030/) (Open; posted Dec 29). New and improved lower bounds at 117 values of k, each from an explicit coloring checked in Lean.
 
 Askully's “Open” label refers to the post's status, not whether the mathematical statement is proved.
